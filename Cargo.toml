@@ -1,0 +1,29 @@
+[package]
+name = "dkls23ctl"
+version = "0.1.0"
+edition = "2021"
+description = "CLI tool for TSS ECDSA signing and key generation using DKLs23"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+dkls23-secp256k1 = { version = "0.5", features = ["serde"] }
+k256 = "0.14.0-rc.7"
+hex = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.11.0-rc.5"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+anyhow = "1"
+rand = "0.10"
+iroh = "0.98"
+n0-error = "0.1"
+futures-util = "0.3"
+elliptic-curve = { version = "0.14.0-rc.4", features = ["arithmetic", "sec1"] }
+rustcrypto-group = "0.14.0-rc.0"
+swarm-discovery = "0.6.0-alpha.2"
+
+[profile.dev]
+opt-level = 0
+debug = true
